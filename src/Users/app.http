@@ -1,0 +1,76 @@
+###
+GET http://localhost:3000/api/users
+###
+GET http://localhost:3000/api/users/1
+
+//Updating existing user 
+###
+PUT http://localhost:3000/api/users/1
+Content-Type: application/json
+
+{
+  "user_id": 1,
+  "first_name": "sohn",
+  "last_name": "Kamau",
+  "email": "johnkamau@gmail.com",
+  "contact_phone": "+254712345678",
+  "role": "user"
+}
+
+
+//Registering a new user
+###
+###
+POST http://localhost:3000/api/auth/register
+Content-Type: application/json
+
+{
+  "first_name": "pohn",
+  "last_name": "Doe",
+  "email": "tfddc@gmail.com",
+    "phone_number": "+254700123456",
+    "password": "securepassword"
+}
+
+//deleting a user by id
+###
+DELETE http://localhost:3000/api/users/16
+
+
+###
+POST http://localhost:3000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "johnkamau@gmail.com",
+  "password": "password123"
+}
+###
+POST http://localhost:3000/api/users
+Content-Type: application/json
+{
+  "first_name": "John",
+  "last_name": "Kamau",
+  "email": "johnkamau@gmail.com",
+  "contact_phone": "+254712345678",
+  "password": "mypassword123",
+  "role": "user"
+}
+
+
+//Login with admin credentials
+###
+POST http://localhost:3000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "mary.wambui@example.com",
+  "password": "password456"
+}
+
+
+###
+
+ GET http://localhost:3000/api/vehicle-Specs
+
+ http://localhost:3000/api/vehicle-specs/1p
